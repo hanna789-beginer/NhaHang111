@@ -1,0 +1,50 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+.nav-link {
+    color: #333 !important; 
+    padding: 10px 15px;
+    text-decoration: none; 
+    transition: all 0.3s ease; 
+}
+.nav-link:hover {
+    color: #d35400 !important; 
+    border-bottom: 2px solid #d35400;
+}
+header{
+    outline: none !important;
+    border:none !important;
+    box-shadow: none !important;
+}
+
+.active .nav-link {
+    color: #d35400 !important;
+    border-bottom: 2px solid #d35400;
+}
+
+
+.logo {
+    mix-blend-mode: multiply;
+    padding-top: 40px !important;
+}
+
+.hero-section {
+    padding: 20px;
+    border: 1px solid #ddd;
+}
+
+.main-food-img {
+    width: 100%;
+    height: auto;
+}
+
+.img-frame {
+    border: 1px dotted #bbb;
+    display: inline-block;
+    width: 100%;
+}
+
+.custom-title {
+    color: #d35400 !important;
+}
